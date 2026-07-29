@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us</title>
+
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body{
+            background: #f4f4f4;
+        }
+
+        .about{
+            max-width: 1000px;
+            margin: 50px auto;
+            padding: 20px;
+        }
+
+        .about h1{
+            text-align: center;
+            margin-bottom: 15px;
+            color: #333;
+        }
+
+        .about p{
+            text-align: center;
+            color: #666;
+            margin-bottom: 40px;
+            line-height: 1.6;
+        }
+
+        .team{
+            display: flex;
+            justify-content: center;
+        }
+
+        .card{
+            background: white;
+            width: 260px;
+            padding: 25px;
+            border-radius: 12px;
+            text-align: center;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: 0.3s;
+        }
+
+        .card:hover{
+            transform: translateY(-8px);
+        }
+
+        .profile{
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            background: #4CAF50;
+            color: white;
+            font-size: 35px;
+            font-weight: bold;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: 0 auto 15px;
+        }
+
+        h2{
+            color: #333;
+            margin-bottom: 8px;
+        }
+
+        h4{
+            color: #4CAF50;
+            margin-bottom: 12px;
+        }
+
+        .card p{
+            color: #555;
+            font-size: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <section class="about">
+        <h1>About Us</h1>
+
+        <p>
+            We are a passionate team dedicated to creating innovative and
+            user-friendly digital solutions. Our goal is to combine creativity,
+            technology, and teamwork to deliver meaningful experiences.
+        </p>
+
+        <div class="team">
+
+            <div class="card">
+                <div class="profile">M</div>
+                <h2>Mukta Hamal</h2>
+                <h4>Team Member</h4>
+                <p>
+                    Passionate about web development, UI/UX design, and building
+                    modern, user-friendly applications.
+                </p>
+            </div>
+
+            <div class="card">
+                <div class="profile">A</div>
+                <h2>Abhisarika Khanal</h2>
+                <h4>Team Member</h4>
+                <p>
+                    Dedicated to creating creative designs and ensuring smooth
+                    user experiences across projects.
+                </p>
+            </div>
+
+            <div class="card">
+                <div class="profile">A</div>
+                <h2>Anugya Thapaliya</h2>
+                <h4>Team Member</h4>
+                <p>
+                    Enthusiastic about problem-solving, teamwork, and developing
+                    efficient software solutions.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+</body>
+</html>
