@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+        <title>Eco Mart</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <h2>Eco Mart</h2>
+
+        <ul>
+            <li><a href="home.html">Home</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="aboutus.html">About</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </nav>
+    
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial, Helvetica, sans-serif;
+        }
+
+        body{
+            background:#f4f7fb;
+        }
+
+        .container{
+            max-width:1100px;
+            margin:50px auto;
+            display:flex;
+            flex-wrap:wrap;
+            background:#fff;
+            border-radius:12px;
+            overflow:hidden;
+            box-shadow:0 10px 25px rgba(0,0,0,.15);
+        }
+
+        .contact-info{
+            flex:1;
+            min-width:300px;
+            background:#0d6efd;
+            color:#fff;
+            padding:40px;
+        }
+
+        .contact-info h2{
+            margin-bottom:20px;
+            font-size:32px;
+        }
+
+        .contact-info p{
+            margin-bottom:20px;
+            line-height:1.7;
+        }
+
+        .contact-info .info{
+            margin-top:25px;
+        }
+
+        .contact-info .info p{
+            margin:15px 0;
+        }
+
+        .contact-form{
+            flex:1;
+            min-width:300px;
+            padding:40px;
+        }
+
+        .contact-form h2{
+            margin-bottom:25px;
+            color:#333;
+        }
+
+        .input-group{
+            margin-bottom:18px;
+        }
+
+        .input-group input,
+        .input-group textarea{
+            width:100%;
+            padding:14px;
+            border:1px solid #ccc;
+            border-radius:8px;
+            font-size:16px;
+            outline:none;
+        }
+
+        .input-group input:focus,
+        .input-group textarea:focus{
+            border-color:#0d6efd;
+        }
+
+        textarea{
+            resize:none;
+        }
+
+        button{
+            background:#0d6efd;
+            color:white;
+            border:none;
+            padding:14px 30px;
+            border-radius:8px;
+            font-size:16px;
+            cursor:pointer;
+            transition:.3s;
+        }
+
+        button:hover{
+            background:#084fc7;
+        }
+
+        @media(max-width:768px){
+            .container{
+                flex-direction:column;
+                margin:20px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <div class="contact-info">
+        <h2>Contact Us</h2>
+
+        <p>
+            We'd love to hear from you! If you have any questions,
+            feedback, or need assistance, please reach out using the
+            contact details or the form.
+        </p>
+
+        <div class="info">
+            <p><strong>📍 Address:</strong><br>123 Main Street, City, Country</p>
+
+            <p><strong>📞 Phone:</strong><br>+1 234 567 890</p>
+
+            <p><strong>✉ Email:</strong><br>info@example.com</p>
+
+            <p><strong>🕒 Working Hours:</strong><br>Mon - Fri: 9:00 AM - 6:00 PM</p>
+        </div>
+    </div>
+
+    <div class="contact-form">
+        <h2>Send a Message</h2>
+
+        <form action="#" method="post">
+
+            <div class="input-group">
+                <input type="text" name="name" placeholder="Your Name" required>
+            </div>
+
+            <div class="input-group">
+                <input type="email" name="email" placeholder="Your Email" required>
+            </div>
+
+            <div class="input-group">
+                <input type="text" name="subject" placeholder="Subject">
+            </div>
+
+            <div class="input-group">
+                <textarea name="message" rows="6" placeholder="Your Message" required></textarea>
+            </div>
+
+            <button type="submit">Send Message</button>
+
+        </form>
+    </div>
+
+</div>
+
+</body>
+</html>
